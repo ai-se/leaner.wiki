@@ -1,4 +1,5 @@
 HERE=${1:-$PWD}
+cd $HERE
 git config --global credential.helper cache
 git config credential.helper 'cache --timeout=3600'
 git config user.name "Tim Menzies"

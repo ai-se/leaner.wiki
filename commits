@@ -1,0 +1,8 @@
+cd $1
+git config --global credential.helper cache
+git config credential.helper 'cache --timeout=3600'
+git config user.name "Tim Menzies"
+git config user.email "tim.menzies@gmail.com"
+git add *
+git commit -am "stuff"
+git push origin master

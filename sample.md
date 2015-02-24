@@ -3,7 +3,7 @@
 | --- | --- | --- |
 
 
-# Keeping a Random Subset of Some Items
+# Random Subsets of  Items
 
 
 ````python

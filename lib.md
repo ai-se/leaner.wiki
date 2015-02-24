@@ -5,7 +5,7 @@
 
 # Lib
 
-### Demo-able
+## Demo-able
 
 A code file X.py may have an associated file Xeg.py
 containing examples, demo, litle tutorials on how to use X.py.
@@ -76,7 +76,6 @@ via (e.g.) `GENIC(k=100)`.
 ### Random Stuff 
 
 ````python
-
 import random
 r     = random.random
 rseed = random.seed
@@ -88,6 +87,10 @@ def first(z) : return z[0]
 def second(z): return z[1]
 def third(z) : return z[2]
 def last(z)  : return z[-1]
+
+def ntiles(lst,tiles):
+  thing = lambda z: lst[ int(len(lst)*z)  ]
+  return [ thing(tile) for tile in tiles ]
 ````
 
 ### Print Stuff
@@ -117,7 +120,6 @@ def g(lst,n=3):
     if isinstance(val,float): val = round(val,n)
     lst[col] = val
   return lst
-
 
 def runs(lst):
   for j,two in enumerate(lst):

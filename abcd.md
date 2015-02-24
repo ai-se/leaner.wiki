@@ -1,7 +1,9 @@
 
+aaa | asdasd | asdas
+--- | ------ | -----
+
 # Collecting Statistics from Classifiers
 
-<table bgcolor=red><tr><td>First </td><td> Second  </td><td> Third  </td></tr></table>
 
 
 Here.

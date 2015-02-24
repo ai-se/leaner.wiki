@@ -1,10 +1,11 @@
 
-[Home](Home) > | [Data](Data) >  | asd  asdas
--------- | --------- | ----------
+[Home](Home)  | [Data](Data)  | Data Mining, a Learner Approacj
+
+
 
 # Collecting Statistics from Classifiers
 
-
+-------- | --------- | ----------
 
 Here.
 

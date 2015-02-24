@@ -1,6 +1,6 @@
 
-aaa | asdasd | asdas
---- | ------ | -----
+[Home] > | [Data] >  | asd  asdas
+-------- | --------- | ----------
 
 # Collecting Statistics from Classifiers
 

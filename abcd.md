@@ -1,8 +1,8 @@
 
 # Collecting Statistics from Classifiers
 
-First   | Second | Third
-------- | ------ | -----
+<table bgcolor=red><tr><td>First </td><td> Second  </td><td> Third  </td></tr></table>
+
 
 Here.
 

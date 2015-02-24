@@ -1,6 +1,6 @@
 
 [Home](Home) | [Data](Data) | Data Mining, a Learner Approacj
---- | ---- | ----
+--- | --- | ---
 
 
 # Collecting Statistics from Classifiers

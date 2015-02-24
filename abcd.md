@@ -1,6 +1,5 @@
 
-[Home](Home) [[home.png]] | [Data](Data) [[data.png]] | Leaner Data Mining
---- | --- | ---
+
 
 
 # Collecting Statistics from Classifiers

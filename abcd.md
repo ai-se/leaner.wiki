@@ -1,5 +1,5 @@
 
-[Home] > | [Data] >  | asd  asdas
+[Home](Home) > | [Data](Data) >  | asd  asdas
 -------- | --------- | ----------
 
 # Collecting Statistics from Classifiers

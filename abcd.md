@@ -1,7 +1,12 @@
 
 # Collecting Statistics from Classifiers
 
+First   | Second | Third
+------- | ------ | -----
+
 Here.
+
+
 
 ````python
 

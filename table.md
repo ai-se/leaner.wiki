@@ -1,4 +1,8 @@
 
+[Home](Home) [[home.png]] | [Data](Data) [[data.png]] | Leaner Data Mining
+--- | --- | ---
+
+
 ## The Era Pattern
 
 Run over the data using a window of size _era_.  For

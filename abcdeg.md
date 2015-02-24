@@ -1,3 +1,7 @@
+
+[Home](Home) [[home.png]] | [Data](Data) [[data.png]] | Leaner Data Mining
+--- | --- | ---
+
 output:
  $ python abcdeg.py 
 # db                   rx           n     a    b    c   d    acc pd  pf  prec f  g  class     

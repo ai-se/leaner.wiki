@@ -1,4 +1,8 @@
 
+[Home](Home) [[home.png]] | [Data](Data) [[data.png]] | Leaner Data Mining
+--- | --- | ---
+
+
 ### Demo-able
 
 A code file X.py may have an associated file Xeg.py

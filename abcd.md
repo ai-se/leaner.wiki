@@ -1,5 +1,5 @@
 
-[Home](Home) | [Data](Data) | Data Mining, a Learner Approacj
+[Home](Home) ![home.png] | [Data](Data) | Data Mining, a Learner Approacj
 --- | --- | ---
 
 

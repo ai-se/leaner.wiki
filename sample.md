@@ -3,9 +3,8 @@
 | --- | --- | --- |
 
 
-# Sampling
+# Keeping a Random Subset of Some Items
 
-Keep some random subset of a set of items.
 
 ````python
 from lib import *

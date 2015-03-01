@@ -1,5 +1,5 @@
 
-[Home](Home) [[home.png]] | [Data](Data) [[data.png]] | Leaner Data Mining |
+| [Home](Home) [[home.png]] | [Data](Data) [[data.png]] | Leaner Data Mining |
 | --- | --- | --- |
 
 
@@ -72,9 +72,20 @@ def header(row,t=None):
 
 def theKlass(t,row): return row[t.klass[0].col]
 
+def theKlasses(t,rows):
+  return [theKlass(t,row) for row in rows]
+
 def cells(row,headers):
   for header in headers:
     cell = row[header.col]
     if cell is not the.TABLE.skip:
       yield cell,header
+
+def cells2(row1,row2,headers):
+  skip = lambda z: z == the.TABLE.skip
+  for header in headers:
+    v1 = row1[header.col]
+    v2 = row2[header.col]
+    if not (skip(v1) and skip(v2)):
+      yield v1, v2, header
 ````
